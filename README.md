@@ -12,6 +12,8 @@ A community-powered accessibility mapping prototype for Indonesia, starting in D
 ![Leaflet](https://img.shields.io/badge/Leaflet-OpenStreetMap-199900?logo=leaflet&logoColor=white)
 ![Status](https://img.shields.io/badge/status-prototype-E9A23B)
 
+**[🌐 Live Demo](https://accessmap-mu.vercel.app/)**
+
 </div>
 
 > [!IMPORTANT]
@@ -47,7 +49,7 @@ Before visiting a public place, many people need to know: is there a ramp? An ac
 You need Node.js 18 or newer and an internet connection for map tiles.
 
 ```bash
-git clone https://github.com/<your-username>/accessmap.git
+git clone https://github.com/gitaacahyaaa/accessmap.git
 cd accessmap
 npm install
 npm run dev
